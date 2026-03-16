@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(#ffe6f0, #fff);
+  overflow-x: hidden;
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.welcome {
+  background: linear-gradient(#ff9a9e, #fad0c4);
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: hotpink;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Balloons */
+.balloons span {
+  position: fixed;
+  bottom: -100px;
+  font-size: 40px;
+  animation: fly 8s infinite;
+}
+
+.balloons span:nth-child(1) { left: 10%; }
+.balloons span:nth-child(2) { left: 30%; animation-delay: 2s; }
+.balloons span:nth-child(3) { left: 60%; animation-delay: 4s; }
+.balloons span:nth-child(4) { left: 80%; animation-delay: 1s; }
+
+@keyframes fly {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-120vh); }
+}
+
+/* Cake bounce */
+.cake-img {
+  font-size: 80px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Slideshow */
+.slideshow img {
+  width: 260px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+.hearts span {
+  position: fixed;
+  top: -10px;
+  font-size: 24px;
+  animation: fall 6s linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(120vh); opacity: 0; }
+}
+@keyframes confettiFall {
+  to { transform: translateY(120vh); opacity: 0; }
+}
